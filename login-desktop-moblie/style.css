@@ -1,0 +1,76 @@
+@media screen {
+    
+}
+@font-face {
+    font-family: 'Inter-regular';
+    src: url('./fonts/static/Inter-Regular.ttf');
+}
+@font-face {
+    font-family: 'Inter-bold';
+    src: url('./fonts/static/Inter-Bold.ttf');
+}
+@font-face {
+    font-family: 'Inter-semi-bold';
+    src: url('./fonts/static/Inter-SemiBold.ttf');
+}
+:root{
+    --primary-color: hsl(0, 0%, 100%);
+    
+    --second-color: hsl(75, 94%, 57%);
+
+    --third-color-1: hsl(0, 0%, 20%);   
+    --third-color-2: hsl(0, 0%, 12%);
+    --third-color-3: hsl(0, 0%, 8%);
+    --size-font: 14px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    background: var(--third-color-3);
+}
+.card{
+    margin-top: 40px;
+    font-family: 'Inter-semi-bold';
+    font-size: var(--size-font);
+    padding: 30px;
+    text-align: center;
+    background-color: var(--third-color-2);
+    border-radius: 15px;
+    color: var(--primary-color);
+    font-weight: 400, 600, 700;
+}
+.card .nom{
+    margin-top: 20px;
+    font-size: 21px;
+    font-family: 'Inter-semi-bold';
+}
+.card .localisation{
+    color: var(--second-color);
+    font-size: 13px;
+    margin-top: -5px;
+}
+.card .bio{
+    font-size: 13px;
+    font-family: 'Inter-regular';
+    margin: 30px;
+}
+.card .button-group{
+    text-align: center;
+    list-style: none;
+    margin-left: -40px;
+}
+.card .button-group .btn{
+    display: block;
+    text-decoration: none;
+    color: var(--primary-color);
+    border: 2px solid var(--third-color-1);
+    border-radius: 10px;
+    background: var(--third-color-1);
+    margin-top: 15px;
+    padding: 13px;
+    transition: 0.2s 0.2s;
+}
+.card .button-group .btn:hover{
+    color: var(--third-color-3);
+    background: var(--second-color);
+}
